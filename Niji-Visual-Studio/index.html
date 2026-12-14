@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Япон хэлний анхан шатны 11 сэдвийг монгол тайлбар, сонсгол, карт, сорилоор сураарай.">
+  <meta name="theme-color" content="#f7f5ff">
+  <title>Нижи · Япон хэлний анги</title>
+  <link rel="icon" href="school-logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#home"><img class="school-logo" src="school-logo.png" width="48" height="48" alt="Сургуулийн лого"><span>Нижи<small>Япон хэлний анги</small></span></a>
+      <nav aria-label="Үндсэн цэс">
+        <a href="#home" data-section="home"><span class="nav-icon" aria-hidden="true">あ</span>Хичээл</a>
+        <a href="#practice" data-section="practice"><span class="nav-icon" aria-hidden="true">✦</span>Давтлага</a>
+        <a href="#japan" data-section="japan"><span class="nav-icon" aria-hidden="true">に</span>Япон</a>
+      </nav>
+      <button class="button light share" id="share"><span aria-hidden="true">▦</span> <span>Линк ба QR</span></button>
+    </div>
+  </header>
+  <main class="shell" id="view"></main>
+  <footer class="shell footer" id="resources">
+    <a class="brand" href="#home"><img class="school-logo" src="school-logo.png" width="36" height="36" alt="Сургуулийн лого"> Нижи</a>
+    <div class="footer-sources">
+      <span>Эх сурвалж</span>
+      <a href="https://www.irodori.jpf.go.jp/en/starter/pdf.html" target="_blank" rel="noopener noreferrer">IRODORI</a>
+      <a href="https://www.nhk.or.jp/lesson/" target="_blank" rel="noopener noreferrer">NHK</a>
+      <a href="https://tadoku.org/japanese/en/free-books-en/" target="_blank" rel="noopener noreferrer">Tadoku</a>
+      <a href="https://jisho.org/" target="_blank" rel="noopener noreferrer">Jisho</a>
+    </div>
+  </footer>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <dialog id="share-dialog" aria-labelledby="share-heading">
+    <form method="dialog"><button class="icon-button close" aria-label="Хаах">×</button></form>
+    <h2 id="share-heading">Сурагчдад хуваалцах</h2>
+    <p>Утасныхаа камераар QR кодыг уншуулах эсвэл линкийг хуулж илгээгээрэй.</p>
+    <div class="qr" id="qr"></div>
+    <input id="share-link" aria-label="Хуваалцах линк" readonly>
+    <div class="actions"><button class="button primary" id="copy">Линк хуулах</button><a class="button light" id="qr-download" download="niji-qr.png">QR татах</a></div>
+  </dialog>
+</body>
+</html>
